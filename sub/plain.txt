@@ -1,0 +1,9 @@
+vless://66d46755-983f-491b-87b4-124b88a199a6@adjust-api.food.baly.iq:443?encryption=none&type=ws&host=vps.h2007-server.ccwu.cc&path=%2Foodi%3Fed%3D2048&security=tls&sni=vps.h2007-server.ccwu.cc&alpn=http%2F1.1&fp=chrome#Oodi-Baly-TLS-443
+vless://66d46755-983f-491b-87b4-124b88a199a6@104.26.1.111:443?encryption=none&type=ws&host=vps.h2007-server.ccwu.cc&path=%2Foodi%3Fed%3D2048&security=tls&sni=vps.h2007-server.ccwu.cc&alpn=http%2F1.1&fp=chrome#Oodi-VIP-1-104.26.1.111
+vless://66d46755-983f-491b-87b4-124b88a199a6@188.114.98.0:443?encryption=none&type=ws&host=vps.h2007-server.ccwu.cc&path=%2Foodi%3Fed%3D2048&security=tls&sni=vps.h2007-server.ccwu.cc&alpn=http%2F1.1&fp=chrome#Oodi-VIP-2-188.114.98.0
+vless://66d46755-983f-491b-87b4-124b88a199a6@188.114.98.234:443?encryption=none&type=ws&host=vps.h2007-server.ccwu.cc&path=%2Foodi%3Fed%3D2048&security=tls&sni=vps.h2007-server.ccwu.cc&alpn=http%2F1.1&fp=chrome#Oodi-VIP-3-188.114.98.234
+vless://66d46755-983f-491b-87b4-124b88a199a6@188.114.99.86:443?encryption=none&type=ws&host=vps.h2007-server.ccwu.cc&path=%2Foodi%3Fed%3D2048&security=tls&sni=vps.h2007-server.ccwu.cc&alpn=http%2F1.1&fp=chrome#Oodi-VIP-4-188.114.99.86
+vless://66d46755-983f-491b-87b4-124b88a199a6@104.21.91.49:443?encryption=none&type=ws&host=vps.h2007-server.ccwu.cc&path=%2Foodi%3Fed%3D2048&security=tls&sni=vps.h2007-server.ccwu.cc&alpn=http%2F1.1&fp=chrome#Oodi-VIP-5-104.21.91.49
+vless://66d46755-983f-491b-87b4-124b88a199a6@104.18.27.180:443?encryption=none&type=ws&host=vps.h2007-server.ccwu.cc&path=%2Foodi%3Fed%3D2048&security=tls&sni=vps.h2007-server.ccwu.cc&alpn=http%2F1.1&fp=chrome#Oodi-VIP-6-104.18.27.180
+vless://66d46755-983f-491b-87b4-124b88a199a6@adjust-api.food.baly.iq:80?encryption=none&type=ws&host=vps.h2007-server.ccwu.cc&path=%2Foodi%3Fed%3D2048&security=none#Oodi-Backup-Port80
+
